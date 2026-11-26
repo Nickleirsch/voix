@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local virtualenv
+venv/
+.venv/
+
+# Large local dependencies (whisper.cpp binaries and models); see README for setup
+vendor/
+
+# Audio files: inputs, decoded copies, and exports are generated or personal
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.aac
+
+# Editor and OS noise
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
